@@ -8,7 +8,7 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Rust](https://img.shields.io/badge/Rust-stable-CE422B?style=flat-square&logo=rust)](https://www.rust-lang.org/)
-[![License](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](LICENSE)
+![License](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)
 
 Load NDS ROM files, edit permission grids, place events, navigate the overworld matrix, and export a patched ROM — all without leaving the editor. Supports Diamond, Pearl, and Platinum for US/EU/JP/KR regions.
 
